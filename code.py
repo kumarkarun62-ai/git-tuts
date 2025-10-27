@@ -1,0 +1,1 @@
+print("karun is a genius")
